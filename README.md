@@ -4,7 +4,7 @@
 
 <br/>
 
-### 🏷️ Associate Data Science Engineer
+### 🏷️ Data Science Engineer
 
 > Building production data systems by day, breaking them by night — then figuring out why.
 
@@ -16,9 +16,7 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-FF6B35?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
   <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Apache%20Iceberg-1F8FD6?style=for-the-badge&logo=apacheiceberg&logoColor=white"/>
   <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white"/>
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
 </p>
@@ -33,10 +31,10 @@ Transitioned from 6 years of civil engineering into data. Now the **sole data en
 LLM-powered (Z.AI API) extraction of 21 structured attributes — firmographics, tech stack, funding signals — across priority tiers. PostgreSQL schemas designed before a single line was written.
 
 **Data Lakehouse Architecture**
-Bronze → Silver → Gold medallion pipeline: Airbyte → AWS S3 → Apache Iceberg → dbt, orchestrated with Airflow.
+Bronze → Silver → Gold medallion pipeline: Airbyte → AWS S3 → dbt, orchestrated with Airflow.
 
-**Real-time Streaming**
-Kafka pipelines replacing 24-48 hour stale batch jobs with minutes-fresh data.
+**Next Up**
+Apache Iceberg table format and Kafka streaming to replace 24-48 hour batch jobs with minutes-fresh data.
 
 ---
 
