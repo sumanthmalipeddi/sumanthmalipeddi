@@ -6,6 +6,8 @@
 
 ### 🏷️ Data Science Engineer
 
+Own GetMySaas's data platform end-to-end — ingestion to serving — and now building the production data systems around it. Promoted from Associate in 13 months.
+
 > Building production data systems by day, breaking them by night — then figuring out why.
 
 ---
