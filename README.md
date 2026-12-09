@@ -33,19 +33,19 @@ I own GetMySaas's data platform end to end, from ingestion to serving, and now d
 
 ### 🏗️ What I'm Building at GetMySaas
 
-Transitioned from 5 years of civil engineering into data. Now the **sole data engineer** at a B2B SaaS intelligence startup, turning multi-source product listings into a validated dataset of 219K vendors.
+Transitioned from 5 years of civil engineering into data. Now the **sole data engineer** at a B2B SaaS intelligence startup, turning multi-source product listings into a validated dataset of 219K vendors. Company code is private; case studies are on my site.
 
-**Agentic research pipeline** ([case study](https://sumanthmalipeddi.com/projects/agentic-research-pipeline))
-A custom MCP server (Python FastMCP) over a Postgres work queue drove 7,841 headless Grok agent sessions (3.58B tokens) with least-privilege DB access, server-side answer validation and per-session cost tracking.
+### 🚀 Latest Projects
 
-**Web data at scale**
-238K profile pages fetched from 5 anti-bot-protected data platforms into an S3 data lake at 94 to 96% match rates, then parsed (embedded JSON, JSON-LD, masked values) into 90,544 verified vendor documents at 3 ms/page.
-
-**Golden records through the warehouse**
-Rule-based mapping onto a 35-attribute contract with cross-source agreement checks, loading 2.8M values through MongoDB → Airbyte → dbt (69/69 tests), tracked on a self-checking data-quality dashboard.
-
-**Zero-loss loads** ([case study](https://sumanthmalipeddi.com/projects/zero-loss-pipeline))
-811K production records through a cursor-killing load balancer with staging gates, count reconciliation and atomic swaps. Medallion layers (Airbyte → S3 → dbt), with Airflow orchestration in progress.
+| Project | What it does | Stack | When |
+|:--------|:-------------|:------|:-----|
+| [🤖 Agentic Research Pipeline](https://sumanthmalipeddi.com/projects/agentic-research-pipeline) | Custom MCP server over a Postgres work queue drove 7,841 headless Grok agent sessions (3.58B tokens) with least-privilege DB access, server-side answer validation and per-session cost tracking | FastMCP · Postgres · LLM agents | Oct to Dec 2026 |
+| 🧩 Data-Platform Parsers | 238K profile pages from 5 anti-bot-protected sites into an S3 lake at 94 to 96% match; parsed (embedded JSON, JSON-LD, masked values) into 90,544 verified vendor documents at 3 ms/page | Playwright · Python · AWS S3/EC2 | Nov 2026 |
+| 🏅 Golden-Record Pipeline | Rule-based mapping onto a 35-attribute contract with cross-source agreement checks; 2.8M values loaded through MongoDB → Airbyte → dbt (69/69 tests) | dbt · Airbyte · MongoDB · Postgres | Nov to Dec 2026 |
+| 📊 Data-Quality Dashboard | 7 pages, 15 datasets, sha256-diffed refresh and a live self-check after every write; caught and corrected a counting bug worth 83,461 values | Python · d3 | Dec 2026 |
+| 🎥 YouTube Knowledge Base | Whole channels into Markdown knowledge bases: 43 channels, ~50,000 documents, LLM-written reports, threaded and resumable | YouTube Data API · Python · Claude | Aug to Dec 2026 |
+| 📚 Research Source Access | Compliance-first fetcher for a 2,293-source research register: robots and paywall rules, legal open copies, identity checks, prompt-injection screening; 1,165 files synced to Drive, byte-verified | Python · OpenAlex · arXiv | Dec 2026 |
+| [🛡️ Zero-Loss Data Platform](https://sumanthmalipeddi.com/projects/zero-loss-pipeline) | 811K production records through a cursor-killing load balancer with staging gates, count reconciliation and atomic swaps; medallion layers with Airflow orchestration in progress | Postgres · MongoDB · dbt | 2026 |
 
 **Next Up**
 Apache Iceberg table format and Kafka streaming to replace long batch jobs with minutes-fresh data.
